@@ -4,7 +4,7 @@
 ![](https://github.com/Kengkarn/TDYT-python_image/blob/master/Capture.PNG)
  -classification(การจำแนกประเภท) : ออกมาเป็นภาพ
  -prediction(การคาดคะเน) : ออกมาเป็นตัวเลข
-### unsupervised learning(การเรียนรู้แบบมีผู้สอน)
+### unsupervised learning(การเรียนรู้แบบไม่มีผู้สอน)
  -clustering(การจัดกลุ่มข้อมูล)
  -association(การหาความสัมพันธ์)
 ### semi-supervised learning(การเรียนรู้แบบกึ่งมีผู้สอน)
