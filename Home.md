@@ -1,7 +1,7 @@
 การเรียนรู้เครื่อง(ML)-การสร้างปัญญาประดิษฐ์ด้วยการใช้ข้อมูล สร้างอัลกอริทึมที่สามารถเรียนรู้ข้อมูลและทำนายข้อมูลได้ 
 ประเภท
 supervised learning(การเรียนรู้แบบมีผู้สอน) เช่น 
-https://github.com/Kengkarn/TDYT-python_image/blob/master/Capture.PNG
+![](https://github.com/Kengkarn/TDYT-python_image/blob/master/Capture.PNG)
  -classification(การจำแนกประเภท) : ออกมาเป็นภาพ
  -prediction(การคาดคะเน) : ออกมาเป็นตัวเลข
 unsupervised learning(การเรียนรู้แบบมีผู้สอน)
